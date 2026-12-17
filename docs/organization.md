@@ -11,7 +11,7 @@ Project-Halo/
 ├── pytest.ini               # config da suíte (testpaths, marker integration)
 ├── ruff.toml                # linter: regras F + lista de exceções que só encolhe (roteiro A4)
 ├── CLAUDE.md                # contexto essencial para toda sessão
-├── docs/                    # documentação do projeto (este arquivo, log, arquitetura, roteiro_reformulacao, plano_bosses...)
+├── docs/                    # documentação do projeto (este arquivo, log, arquitetura, roteiro_reformulacao, plano_bosses, todo...)
 ├── assets/                  # ~120 MB, carregados por carregar_assets() (menos os fundos das fases: sob demanda)
 │   ├── data/ranking.json    # ranking em dev (versionado); no .exe vai para %APPDATA%/ProjectHalo
 │   ├── img/map/<n>/         # m<n>.tmj (Tiled) + imagem de fundo; existem as fases 0–8

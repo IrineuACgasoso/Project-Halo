@@ -28,6 +28,10 @@ O Hunter ainda não está na `BossBase`. **Não validado na tela real:** as luta
 
 ---
 
+## 2026-12-17 | TODO de features
+- `docs/todo.md`: lista viva de features por categoria (armas, bosses, skins, skills, veículos e outras), cada item com uma descrição curta; separada das pendências do log.
+- Primeiros itens, com a descrição em aberto para o usuário: armas (lança-chamas, Gravity Hammer), bosses (Truth, Guardian, Cortana, Escharum, Atriox) e veículos (Warthog e Pelican funcionais, Ghost, Wraith).
+
 ## 2026-11-26 | Tartarus reformulado e efeitos reaproveitáveis
 - **Tartarus na `BossBase`** (`bosses/tartarus/`, números em `config.py`): Barreira do Punho de Rukt (-90%); golpe pesado que erra sobrecarrega 3 s e soma na barra de esquivas do topo do HUD; barra cheia derruba a barreira por 9 s e dispara o Chieftain Rampage (3 dashes + explosões; esquivou dos 3: ofegante, ×1,5 de dano). IA ofensiva por alcance: vórtice (aura roxa com lentidão + puxão fraco), onda sísmica (rect largo, knockback + lentidão), salto meteoro (pouso previsto). Fúria (35%): +35% de velocidade, aura vermelha, Punho de Rukt (cruz + diagonais com energia do chão), Hammer Run e 3 Brutes fora da rotina. Nunca recua; preso, salta.
 - **Halo** (`tartarus/halo.py`): cronômetro no topo (180 s, era 120), fade branco e game over direto (`Game.perder_partida`). O kit antigo foi para o Atriox (Escharum continua com a cópia dele).

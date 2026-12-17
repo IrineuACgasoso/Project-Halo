@@ -16,7 +16,7 @@ Golden (`tests/golden/`): `--atualizar-golden` só em mudança de comportamento 
 ## Economia de contexto (regra do usuário)
 - Os docs **não** são carregados sozinhos. Leia só a seção que a tarefa pede: `docs/organization.md` ("Onde mexer para..."),
   topo de `docs/log.md` (pendências e decisões), `docs/architecture.md`, `docs/conventions.md`, `docs/testing.md`,
-  `docs/plano_bosses.md` e `docs/roteiro_reformulacao.md` (só etapas do roteiro).
+  `docs/plano_bosses.md`, `docs/roteiro_reformulacao.md` (só etapas do roteiro) e `docs/todo.md` (features a fazer, por título).
 - Busque antes de ler; leia o trecho, não o arquivo. Nunca imprima `tests/golden/`, `.tmj`, `perf_base.json` nem saída inteira de pytest (`| tail`).
 - **Testes:** só o que é crítico (dano, status, colisão, progressão, dados, travamento, regressão de bug real). Nada de teste de
   aparência, de número de balanceamento, de parâmetro inválido de config ou de equivalência com código antigo. Prefira 1 teste
